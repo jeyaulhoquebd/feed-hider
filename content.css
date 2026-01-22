@@ -1,0 +1,317 @@
+/* ========== GENERAL RESET ========== */
+* {
+  transition: opacity 0.3s ease;
+}
+
+/* ========== FACEBOOK ========== */
+/* Main Feed - Hide */
+div[data-pagelet="Feed"],
+div[role="feed"],
+div[aria-label="News Feed"],
+div[data-visualcompletion="ignore-dynamic"]:has(> div > div > div > a[role="article"]) {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Facebook Reels/Suggested Videos */
+div[aria-label="Video feed"] {
+  display: none !important;
+}
+
+/* Keep These Visible */
+/* Navigation/Sidebar */
+[data-pagelet="LeftRail"],
+div[role="navigation"],
+[role="navigation"] {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+/* Stories */
+[aria-label="Stories"],
+div[aria-label="Stories"] {
+  display: flex !important;
+  visibility: visible !important;
+}
+
+/* Create Post Box */
+[aria-label="Create a post"],
+[role="button"][aria-label*="Create"] {
+  display: block !important;
+}
+
+/* Search Bar */
+input[type="search"],
+input[placeholder*="Search"],
+form[role="search"] {
+  display: block !important;
+}
+
+/* Messenger & Notifications */
+[aria-label="Messenger"],
+[aria-label*="Notification"],
+[href*="/notifications"] {
+  display: block !important;
+}
+
+/* Groups, Events, Pages */
+[href*="/groups/"],
+[href*="/events/"],
+[href*="/pages/"] {
+  display: block !important;
+}
+
+/* ========== YOUTUBE ========== */
+/* Homepage Recommendations */
+#contents.ytd-rich-grid-renderer,
+ytd-rich-section-renderer,
+ytd-rich-grid-row {
+  display: none !important;
+  height: 0 !important;
+  min-height: 0 !important;
+}
+
+/* Sidebar Recommendations */
+#secondary,
+ytd-watch-next-secondary-results-renderer,
+#related {
+  display: none !important;
+}
+
+/* Shorts Shelf */
+ytd-reel-shelf-renderer {
+  display: none !important;
+}
+
+/* Keep These Visible */
+/* Header & Search */
+#masthead,
+#search-form,
+#container.ytd-searchbox {
+  display: block !important;
+}
+
+/* Side Menu */
+#guide,
+#guide-inner-content {
+  display: block !important;
+}
+
+/* Video Player */
+#player,
+#movie_player,
+.video-stream {
+  display: block !important;
+}
+
+/* Comments Section */
+#comments,
+ytd-comments {
+  display: block !important;
+}
+
+/* Subscription Feed */
+ytd-browse[page-subtype="subscriptions"] #contents {
+  display: block !important;
+}
+
+/* Search Results */
+ytd-item-section-renderer:has(#contents) {
+  display: block !important;
+}
+
+/* Channel Page */
+#channel-container {
+  display: block !important;
+}
+
+/* ========== TWITTER/X ========== */
+/* Home Timeline */
+div[data-testid="primaryColumn"] div[aria-label*="Timeline"],
+div[aria-label="Timeline: Your Home Timeline"],
+main div[role="region"][aria-label*="Timeline"],
+section[aria-labelledby^="accessible-list-"] {
+  display: none !important;
+}
+
+/* Trends in Home (but keep search trends) */
+div[data-testid="primaryColumn"] div[data-testid="cellInnerDiv"]:has(article) {
+  display: none !important;
+}
+
+/* Keep These Visible */
+/* Left Sidebar */
+nav[role="navigation"],
+div[data-testid="sidebarColumn"] {
+  display: block !important;
+}
+
+/* Search Box */
+div[data-testid="searchBox"],
+form[role="search"] {
+  display: block !important;
+}
+
+/* Tweet Composer */
+div[data-testid="tweetTextarea_0"],
+[data-testid="tweetButton"] {
+  display: block !important;
+}
+
+/* Notifications */
+a[href="/notifications"],
+[data-testid="AppTabBar_Notifications_Link"] {
+  display: block !important;
+}
+
+/* Messages */
+a[href="/messages"],
+[data-testid="AppTabBar_DirectMessage_Link"] {
+  display: block !important;
+}
+
+/* Profile */
+a[href*="/profile"],
+a[href*="/account"] {
+  display: block !important;
+}
+
+/* Lists & Bookmarks */
+a[href*="/lists"],
+a[href*="/bookmarks"] {
+  display: block !important;
+}
+
+/* ========== INSTAGRAM ========== */
+/* Main Feed Posts */
+main article,
+div[role="presentation"] article,
+div[aria-label="Feed"],
+section > div > div > div > div > article {
+  display: none !important;
+}
+
+/* Reels in Feed */
+[href*="/reels/"] {
+  display: none !important;
+}
+
+/* Keep These Visible */
+/* Stories Bar */
+section > div > div > div[role="button"],
+[aria-label="Stories"] {
+  display: flex !important;
+}
+
+/* Navigation Bar */
+nav,
+header {
+  display: flex !important;
+}
+
+/* Direct Message Icon */
+a[href*="/direct/inbox/"],
+[aria-label="Direct"] {
+  display: block !important;
+}
+
+/* Explore Page */
+a[href*="/explore/"],
+[aria-label="Explore"] {
+  display: block !important;
+}
+
+/* Notifications */
+a[href*="/accounts/activity"],
+[aria-label="Notifications"] {
+  display: block !important;
+}
+
+/* Profile */
+a[href*="/accounts/"],
+[aria-label="Profile"] {
+  display: block !important;
+}
+
+/* Search Bar */
+input[type="search"],
+input[placeholder="Search"] {
+  display: block !important;
+}
+
+/* Create New Post */
+[aria-label="New Post"] {
+  display: block !important;
+}
+
+/* ========== COMMON VISIBLE ELEMENTS ========== */
+/* All Message/Chat Buttons */
+[aria-label*="Message"],
+[aria-label*="Messenger"],
+[aria-label*="Chat"],
+[href*="/messages"],
+[href*="/direct"],
+button:has(svg[aria-label*="message"]) {
+  display: block !important;
+}
+
+/* All Notification Bells */
+[aria-label*="Notification"],
+button[aria-label*="Notification"],
+[href*="/notifications"],
+button:has(svg[aria-label*="notification"]) {
+  display: block !important;
+}
+
+/* All Profile/Account Links */
+[aria-label*="Profile"],
+[href*="/profile"],
+[href*="/account"],
+[href*="/me"],
+button:has(svg[aria-label*="profile"]) {
+  display: block !important;
+}
+
+/* All Search Functionality */
+input[type="search"],
+input[placeholder*="Search"],
+form[role="search"],
+button[type="submit"]:has(svg[aria-label*="search"]) {
+  display: block !important;
+}
+
+/* All Settings/Logout */
+[href*="/settings"],
+[href*="/logout"],
+[aria-label*="Settings"],
+[aria-label*="Menu"] {
+  display: block !important;
+}
+
+/* ========== FEED REPLACEMENT MESSAGE ========== */
+/* Optional: Add a message where feed was */
+.feed-hider-message {
+  display: block !important;
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  margin: 20px;
+  border: 2px dashed #ddd;
+}
+
+.feed-hider-message::before {
+  content: "🎯 ফোকাসড মোড";
+  display: block;
+  font-size: 24px;
+  font-weight: bold;
+  color: #4CAF50;
+  margin-bottom: 10px;
+}

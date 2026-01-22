@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ফিড হাইডার</title>
+    <link rel="stylesheet" href="popup.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="header-icon">
+                <i class="fas fa-eye-slash"></i>
+            </div>
+            <div class="header-text">
+                <h1>ফিড হাইডার</h1>
+                <p class="tagline">ফোকাসড ওয়ার্ক, ডিস্ট্রাকশন ফ্রি</p>
+            </div>
+        </div>
+        
+        <!-- Stats -->
+        <div class="stats">
+            <div class="stat-item">
+                <i class="fas fa-clock"></i>
+                <span>সময় বাঁচান</span>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-brain"></i>
+                <span>ফোকাস বাড়ান</span>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-shield-alt"></i>
+                <span>প্রাইভেসি</span>
+            </div>
+        </div>
+        
+        <!-- Platform Settings -->
+        <div class="section">
+            <h2><i class="fas fa-sliders-h"></i> প্ল্যাটফর্ম সেটিংস</h2>
+            
+            <div class="platform">
+                <div class="platform-header">
+                    <i class="fab fa-facebook" style="color: #1877F2;"></i>
+                    <span>ফেসবুক</span>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="facebookToggle" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+            
+            <div class="platform">
+                <div class="platform-header">
+                    <i class="fab fa-youtube" style="color: #FF0000;"></i>
+                    <span>ইউটিউব</span>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="youtubeToggle" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+            
+            <div class="platform">
+                <div class="platform-header">
+                    <i class="fab fa-twitter" style="color: #1DA1F2;"></i>
+                    <span>টুইটার/X</span>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="twitterToggle" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+            
+            <div class="platform">
+                <div class="platform-header">
+                    <i class="fab fa-instagram" style="color: #E4405F;"></i>
+                    <span>ইনস্টাগ্রাম</span>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="instagramToggle" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+        
+        <!-- Info Box -->
+        <div class="info-box">
+            <h3><i class="fas fa-info-circle"></i> কী লুকাবে ও কী দেখাবে</h3>
+            <ul>
+                <li><i class="fas fa-times-circle" style="color: #ff4444;"></i> <strong>লুকানো:</strong> শুধু ফিড/টাইমলাইন</li>
+                <li><i class="fas fa-check-circle" style="color: #00C851;"></i> <strong>দেখা যাবে:</strong> মেসেজ, নোটিফিকেশন, সার্চ</li>
+                <li><i class="fas fa-check-circle" style="color: #00C851;"></i> <strong>দেখা যাবে:</strong> প্রোফাইল, সেটিংস, ভিডিও প্লেয়ার</li>
+                <li><i class="fas fa-check-circle" style="color: #00C851;"></i> <strong>দেখা যাবে:</strong> সব ধরণের চ্যাট ও কমেন্টস</li>
+            </ul>
+        </div>
+        
+        <!-- Buttons -->
+        <div class="buttons">
+            <button id="saveBtn" class="btn btn-primary">
+                <i class="fas fa-save"></i> সেভ করুন
+            </button>
+            <button id="reloadBtn" class="btn btn-secondary">
+                <i class="fas fa-sync-alt"></i> রিলোড ট্যাব
+            </button>
+        </div>
+        
+        <!-- Status -->
+        <div id="status" class="status"></div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <p><i class="fas fa-code"></i> তৈরি করেছেন: আপনি</p>
+            <p class="version">ভার্সন ১.০.০</p>
+        </div>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>

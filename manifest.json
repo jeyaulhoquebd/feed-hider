@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "ফিড হাইডার",
+  "version": "1.0.0",
+  "description": "ফেসবুক, ইউটিউব, টুইটার, ইনস্টাগ্রামের শুধু ফিড লুকায়",
+  
+  "permissions": ["storage"],
+  
+  "action": {
+    "default_popup": "popup.html"
+  },
+  
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.facebook.com/*",
+        "*://*.youtube.com/*",
+        "*://*.twitter.com/*",
+        "*://*.x.com/*",
+        "*://*.instagram.com/*"
+      ],
+      "css": ["content.css"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
